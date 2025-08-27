@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# SQLite DB and journals
+volunteer_tasks.db
+volunteer_tasks.db-journal
+volunteer_tasks.db-shm
+volunteer_tasks.db-wal
+
+# Environment
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
